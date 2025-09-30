@@ -1,0 +1,110 @@
+- title: "Introduction to Artificial Intelligence for Beginners"
+  description: "Explain what AI is, its basic concepts, and real-world examples like chatbots or recommendation systems."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "What Is AI? A Simple Explanation for Newbies"
+  description: "Break down AI concepts in plain language with examples like virtual assistants or image recognition."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Getting Started with Python for AI"
+  description: "Guide to setting up Python and installing libraries like NumPy or pandas for AI-related tasks."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Understanding Machine Learning Basics"
+  description: "Introduce machine learning concepts like supervised and unsupervised learning with simple examples."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Guide to Exploring AI Datasets"
+  description: "Tutorial on finding and using free datasets (e.g., from Kaggle) for beginner AI projects."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Building a Simple Chatbot with Python"
+  description: "Step-by-step guide to creating a rule-based chatbot using Python and basic conditional logic."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Introduction to AI Libraries: NumPy and Pandas"
+  description: "Explain how to use NumPy for numerical operations and pandas for data handling in AI projects."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Guide to Visualizing Data for AI with Matplotlib"
+  description: "Tutorial on creating basic charts (e.g., bar or line) with Matplotlib to analyze AI datasets."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "What Are Neural Networks? A Beginner’s Overview"
+  description: "Describe neural networks in simple terms, with an analogy to how they mimic the brain."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
+- title: "Guide to Using Pre-Trained AI Models"
+  description: "Instructions for experimenting with pre-trained models like sentiment analysis using Hugging Face."
+  tags:
+    - "Beginner"
+    - "OpenSource"
+    - "AI"
+    
+  labels:
+    - "good first issue"
+    - "blog"
+
